@@ -1,4 +1,8 @@
 # When you want to read from a csv file and set it in a property in SOAP UI
+
+
+
+
 `_import com.eviware.soapui.support.XmlHolder_
 _def myTestCase = context.testCase_
 _def counter,next,previous,size_
